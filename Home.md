@@ -1,6 +1,6 @@
 # Reference
 * i2c-tools
- * https://github.com/mozilla-b2g/i2c-tools
+ . https://github.com/mozilla-b2g/i2c-tools
 * smbus.c
  * https://github.com/mozilla-b2g/i2c-tools/blob/master/lib/smbus.c
 * The SMBus Protocol
