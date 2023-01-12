@@ -13,3 +13,5 @@
 * i2cget.c
   * https://git.kernel.org/pub/scm/utils/i2c-tools/i2c-tools.git/tree/tools/i2cget.c
   * https://git.kernel.org/pub/scm/utils/i2c-tools/i2c-tools.git/tree/tools/i2cget.8
+* The SMBus Protocol
+  * https://docs.kernel.org/i2c/smbus-protocol.html
